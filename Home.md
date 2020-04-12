@@ -14,4 +14,4 @@ CHIMBLE is built around a mass balance routine, coupled to:
 In addition, CHIMBLE includes:
 * Scenarios, so that you can apply custom parameters without changing a default set of parameters.
 * Likewise, "Events" allow the user to apply specific modifications such as a shift in precipitation at a specific time.
-* An automated parameter search routine that uses an evolutionary based algorithm to attempt to identify multiple undetermined parameters for the best model fit. 
+* An automated parameter search routine that uses an algorithm based on evolutionary processes to attempt to identify multiple undetermined parameters for the best model fit. 
