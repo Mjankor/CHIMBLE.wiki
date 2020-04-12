@@ -4,7 +4,7 @@ You'll need to compile the CHIMBLE Rcpp code using a C++ compiler. OS X (and pro
 
 The following code is used to compile the CHIMBLERcpp library.
 
-`rm(list=ls()) #Clears any other data  
+`rm(list=ls()) #Clears any other data
 library(Rcpp) #Load Rcpp library  
 setwd("CHIMBLE 2/Modules") #Set the working directory to the code directory  
 compileAttributes(pkgdir = "CHIMBLERcpp") #Start compile  
