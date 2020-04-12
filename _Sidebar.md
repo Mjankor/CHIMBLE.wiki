@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/Mjankor/CHIMBLE/wiki)
 * [Installation](https://github.com/Mjankor/CHIMBLE/wiki/Installation)
 * [Input Files](https://github.com/Mjankor/CHIMBLE/wiki/Input-Files)
-* [Parameters]
-* [Usage]
+* [Parameters](https://github.com/Mjankor/CHIMBLE/wiki/Parameters)
+* [Usage](https://github.com/Mjankor/CHIMBLE/wiki/Usage)
