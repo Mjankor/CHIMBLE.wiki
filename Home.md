@@ -10,3 +10,8 @@ CHIMBLE is built around a mass balance routine, coupled to:
 * A dual layer soil system,
 * A complete chemistry mass balance, which couples lake water chemistry to water activity (for evaporation and isotopic fractionation),
 * A complete 18O and 2H mass balance with evaporative isotopic fractionation as per the Craig and Gordon model (1965), and including atmospheric feedback.
+
+In addition, CHIMBLE includes:
+* Scenarios, so that you can apply custom parameters without changing a default set of parameters.
+* Likewise, "Events" allow the user to apply specific modifications such as a shift in precipitation at a specific time.
+* An automated parameter search routine that uses an evolutionary based algorithm to attempt to identify multiple undetermined parameters for the best model fit. 
