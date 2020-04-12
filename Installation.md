@@ -10,6 +10,7 @@ The following code is used to compile the CHIMBLERcpp library.
     compileAttributes(pkgdir = "CHIMBLERcpp") #Start compile
     system("R CMD build CHIMBLERcpp")
     system("R CMD install CHIMBLERcpp_1.0.tar.gz")
-    library(CHIMBLERcpp) #Load the new Library```
+    library(CHIMBLERcpp) #Load the new Library
+```
 
 CHIMBLE is designed to be dragged and dropped onto R using the standard R program. This process can automatically establish the working directory for the duration of the model run. You can probably also run CHIMBLE through programs like R Studio, but you'll need to set your working directories appropriately.
