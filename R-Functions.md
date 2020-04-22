@@ -3,7 +3,6 @@ CHIMBLE consists of multiple R script files, each of which contains a series of 
 
 1. Chimble 2.0.R  
 This is a very simple script that simply calls each R or C script/program as required. 
- 
 2. Apply Modifiers.r
 3. Autocalibration.R
 4. CHIMBLE Setup.r
