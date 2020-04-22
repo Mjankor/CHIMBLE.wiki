@@ -3,8 +3,8 @@ CHIMBLE consists of multiple R script files, each of which contains a series of 
 
 1. Chimble 2.0.R  
 This is a very simple script that simply calls each R or C script/program as required. It contains two functions.
-* LoadVariables - Loads variable found in a file. (e.g. all parameters stored in a preferences file).
-* LoadAllVariables - Uses LoadVariable to load all variables found in all the files loaded during setup.
+> * LoadVariables - Loads variable found in a file. (e.g. all parameters stored in a preferences file).
+> * LoadAllVariables - Uses LoadVariable to load all variables found in all the files loaded during setup.
 
 2. Apply Modifiers.r
 3. Autocalibration.R
