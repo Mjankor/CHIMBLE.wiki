@@ -10,11 +10,13 @@ This is a very simple script that simply calls each R or C script/program as req
 This script simply applies any modifiers specified in the preferences to the entire meteorological file. This script is rarely called, as most modifiers are called as part of a scenario, rather than specified as a default in the preferences.
 
 3. Autocalibration.R  
-Autocalibration is a script that is intended to provide a route for auto-calibration of multiple parameters. Most lake models are underdetermined, and CHIMBLE may require calibration of many parameters at once. 
-> * InitialiseFirstGeneration
-> *
-> *
-> *
+Autocalibration is a script that is intended to provide a route for auto-calibration of multiple parameters. Most lake models are underdetermined, and CHIMBLE may require calibration of many parameters at once. Autocalibration is an evolution-based methodology to identify the best fitting parameters. It calibrates for a user-specified set of parameters, each with a user-specified range of likely values. 
+> * InitialiseFirstGeneration – Creates a population of model candidates, with values for each parameter drawn randomly from the likely range for each parameter.
+> * RunGeneration – For each member of the population, runs CHIMBLE with that member's parameters, and records the RMSE for water level, surface temp and water chemistry.
+> * Mutator – Modifies a parameter by mutating the parameter by a small percentage (currently < 20%).
+> * Evolve – Chooses the best fitting model candidates (half of the population), and mutates them using Mutator to form a new population. This process is performed twice (so each of the best fitting members has two offspring), so the population count remains steady.
+> * PlotCal - Plots the RMSE value for a chosen metric (Levels, Chem or Temps) against the generation.
+> * RunCalibration - Runs the evolution calibration cycle for a user-specified number of generations.
 
 4. CHIMBLE Setup.r
 5. Clean output file generator.r
