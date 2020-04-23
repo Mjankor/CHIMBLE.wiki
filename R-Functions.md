@@ -9,7 +9,13 @@ This is a very simple script that simply calls each R or C script/program as req
 2. Apply Modifiers.r  
 This script simply applies any modifiers specified in the preferences to the entire meteorological file. This script is rarely called, as most modifiers are called as part of a scenario, rather than specified as a default in the preferences.
 
-3. Autocalibration.R
+3. Autocalibration.R  
+Autocalibration is a script that is intended to provide a route for auto-calibration of multiple parameters. Most lake models are underdetermined, and CHIMBLE may require calibration of many parameters at once. 
+> * InitialiseFirstGeneration
+> *
+> *
+> *
+
 4. CHIMBLE Setup.r
 5. Clean output file generator.r
 6. Conversions.r
