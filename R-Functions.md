@@ -7,6 +7,8 @@ This is a very simple script that simply calls each R or C script/program as req
 > * LoadAllVariables - Uses LoadVariable to load all variables found in all the files loaded during setup.
 
 2. Apply Modifiers.r
+This script simply applies any modifiers specified in the preferences to the entire meteorological file. This script is rarely called, as most modifiers are called as part of a scenario, rather than specified as a default in the preferences.
+
 3. Autocalibration.R
 4. CHIMBLE Setup.r
 5. Clean output file generator.r
