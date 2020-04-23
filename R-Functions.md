@@ -38,13 +38,15 @@ A series of useful functions that are used to convert between various objects.
 > * func.MonthNum – Returns the month number based on the month name. e.g. "Jan" returns 1.
 > * func.RaVal – Estimates extraterrestrial radiation. Not used. Instead func.Ra (below) is used, which uses the FAO calculations. Based on: `Valiantzas, J. D. (2006). Simplified versions for the Penman evaporation equation using routine weather data. Journal of Hydrology, 331(3), 690-702. 
 `
-> * func.Ra – Updated estimation of extraterrestrial radiation, using the FAO calculations. `Allen, R. G., Pereira, L. S., Raes, D., & Smith, M. (1998). Crop evapotranspiration-Guidelines for computing crop water requirements-FAO Irrigation and drainage paper 56. FAO, Rome, 300(9), D05109. 
+> * func.Ra – Updated estimation of extraterrestrial radiation, using the FAO calculations. 
+>>`Allen, R. G., Pereira, L. S., Raes, D., & Smith, M. (1998). Crop evapotranspiration-Guidelines for computing crop water requirements-FAO Irrigation and drainage paper 56. FAO, Rome, 300(9), D05109. 
 `
 > * func.monthlength – Calculates the days in any given month (not used).
 > * DaysInMonth – Improved version that calculates the days in any given month (including leap years).
 > * MonthNum – Simplified version of func.MonthNum for use in functions like mapply.
 > * ECToTDS – Converts EC values to TDS using a conversion factor.
-> * PracToRefSalinity – Converts Reference Salinity to Practical Salinity. `Millero, F. J., & Huang, F. (2009). The density of seawater as a function of salinity (5 to 70 g kg<sup>&minus;1</sup>) and temperature (273.15 to 363.15 K). Ocean Sci., 5(2), 91-100. doi:10.5194/os-5-91-2009
+> * PracToRefSalinity – Converts Reference Salinity to Practical Salinity. 
+>> `Millero, F. J., & Huang, F. (2009). The density of seawater as a function of salinity (5 to 70 g kg<sup>&minus;1</sup>) and temperature (273.15 to 363.15 K). Ocean Sci., 5(2), 91-100. doi:10.5194/os-5-91-2009
 `
 > * PracToAbsSalinity – Not currently used.
 7. Create running matrixes.r
