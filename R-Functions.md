@@ -18,7 +18,15 @@ Autocalibration is a script that is intended to provide a route for auto-calibra
 > * PlotCal - Plots the RMSE value for a chosen metric (Levels, Chem or Temps) against the generation.
 > * RunCalibration - Runs the evolution calibration cycle for a user-specified number of generations.
 
-4. CHIMBLE Setup.r
+4. CHIMBLE Setup.r  
+This module sets up the file paths, reads the preferences and parameters files and applies any variable modifications.
+> * VarCompare – This function compares parameter names against those in a scenario file. If a parameter is found in the scenario file, then its value is used in place of the default parameter values. This is only used in the RebuildPaths function. A variant of this function (VarCompareAll) is used for other parameters.
+> * LoadFile – Loads files based on their filepath, and the type of file (Static, Timeseries, Grid).
+> * RebuildPaths – This function builds the paths for input files, based on their subfolder and filename stored in the Filepaths preference file. 
+> * VarCompareAll – Compares parameter names against those in a scenario file. If a parameter is found in the scenario file, then its value is used in place of the default parameter values.
+> * CreateVarList – Makes a complete list of all active parameters so that the user can quickly view them (call with 'VarList'). 
+> * CheckNames – Checks for any duplicated parameters.
+
 5. Clean output file generator.r
 6. Conversions.r
 7. Create running matrixes.r
