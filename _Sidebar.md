@@ -3,7 +3,7 @@
 * [Reservoirs](https://github.com/Mjankor/CHIMBLE/wiki/Reservoirs)
 * [Input Files](https://github.com/Mjankor/CHIMBLE/wiki/Input-Files)
 * [Parameters](https://github.com/Mjankor/CHIMBLE/wiki/Parameters)
-* [Scenarios and Events] (https://github.com/Mjankor/CHIMBLE/wiki/Scenarios)
+* [Scenarios and Events](https://github.com/Mjankor/CHIMBLE/wiki/Scenarios)
 * [Usage](https://github.com/Mjankor/CHIMBLE/wiki/Usage)
 ***
 * [R Functions](https://github.com/Mjankor/CHIMBLE/wiki/R-Functions)
