@@ -47,8 +47,17 @@ A series of useful functions that are used to convert between various objects.
 > * PracToRefSalinity – Converts Reference Salinity to Practical Salinity. `Millero, F. J., & Huang, F. (2009). The density of seawater as a function of salinity (5 to 70 g kg<sup>&minus;1</sup>) and temperature (273.15 to 363.15 K). Ocean Sci., 5(2), 91-100. doi:10.5194/os-5-91-2009
 `
 > * PracToAbsSalinity – Not currently used.
-7. Create running matrixes.r
-8. Event manager.r
+
+7. Create running matrixes.r  
+Sets up Lake, Chemistry, etc matrices that are filled out as the model runs. 
+> * RunningMatrixLength – Calculates the row length required based on the length of the Meteorology input file.
+> * FinalLine – This function just generates a final date and timestep for the end of the running matrixes. The running matrixes are always 1 row longer than the Met timeseries file. 
+> * IsotopeInitial – Preps the isotope matrix with columns for each isotope, for each reservoir, and an appropriate length.
+> * ChemistryInitial – Does the same as IsotopeInitial for chemistry.
+
+8. Event manager.r  
+
+
 9. Groundwater Module Initialisation.r
 10. Groundwater Placeholder.r
 11. Hydrology functions.r
