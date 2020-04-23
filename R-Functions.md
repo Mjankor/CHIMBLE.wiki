@@ -1,5 +1,5 @@
 A list of all the R functions included in the CHIMBLE code.
-CHIMBLE consists of multiple R script files, each of which contains a series of functions. There is also a library called CHIMBLERcpp_1.0 which contains the main program loop written in C++ and reliant upon the Rcpp library.
+CHIMBLE consists of multiple R script files, each of which contains a series of functions. There is also a library called CHIMBLERcpp_1.0 which contains the main program loop written in C++ and reliant upon the Rcpp library. There is also additional code besides the functions. Each script may also include code that runs when called. 
 
 1. Chimble 2.0.R  
 This is a very simple script that simply calls each R or C script/program as required. It contains two functions.
@@ -27,8 +27,26 @@ This module sets up the file paths, reads the preferences and parameters files a
 > * CreateVarList – Makes a complete list of all active parameters so that the user can quickly view them (call with 'VarList'). 
 > * CheckNames – Checks for any duplicated parameters.
 
-5. Clean output file generator.r
-6. Conversions.r
+5. Clean output file generator.r  
+Converts the running matrixes (that record model state for each timestep) and converts it into a nice clean file.
+> * func.Sample – Makes sure that samples are taken from the appropriate reservoir, based on the stratification depth
+
+6. Conversions.r  
+A series of useful functions that are used to convert between various objects.
+> * func.DMS – Converts from degrees, minutes, seconds to radians. Required for calculating solar radiation from latitude.
+> * func.Month – Converts month to a number, and adds the current proportion of the month. e.g for 8 timesteps per month, the month of January + 4 timesteps will return 1.5 (halfway through month 1).
+> * func.MonthNum – Returns the month number based on the month name. e.g. "Jan" returns 1.
+> * func.RaVal – Estimates extraterrestrial radiation. Not used. Instead func.Ra (below) is used, which uses the FAO calculations. Based on: `Valiantzas, J. D. (2006). Simplified versions for the Penman evaporation equation using routine weather data. Journal of Hydrology, 331(3), 690-702. 
+`
+> * func.Ra – Updated estimation of extraterrestrial radiation, using the FAO calculations. `Allen, R. G., Pereira, L. S., Raes, D., & Smith, M. (1998). Crop evapotranspiration-Guidelines for computing crop water requirements-FAO Irrigation and drainage paper 56. FAO, Rome, 300(9), D05109. 
+`
+> * func.monthlength – Calculates the days in any given month (not used).
+> * DaysInMonth – Improved version that calculates the days in any given month (including leap years).
+> * MonthNum – Simplified version of func.MonthNum for use in functions like mapply.
+> * ECToTDS – Converts EC values to TDS using a conversion factor.
+> * PracToRefSalinity – Converts Reference Salinity to Practical Salinity. `Millero, F. J., & Huang, F. (2009). The density of seawater as a function of salinity (5 to 70 g kg<sup>&minus;1</sup>) and temperature (273.15 to 363.15 K). Ocean Sci., 5(2), 91-100. doi:10.5194/os-5-91-2009
+`
+> * PracToAbsSalinity – Not currently used.
 7. Create running matrixes.r
 8. Event manager.r
 9. Groundwater Module Initialisation.r
