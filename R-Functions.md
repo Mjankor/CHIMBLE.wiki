@@ -56,9 +56,13 @@ Sets up Lake, Chemistry, etc matrices that are filled out as the model runs.
 > * ChemistryInitial – Does the same as IsotopeInitial for chemistry.
 
 8. Event manager.r  
+This function is used to maintain events and scenarios.
+> * EventFlagger - This function parses through the ScenarioEvents dataframe and places a flag in the Met file for each event.
+> * EventCompare – This function works with FindEvents. FindEvents finds the event date, and this function builds the correct dataset for that date. These datasets are then compiled in a list that is accessible during the C++ based model run.
+> * FindEvents – Because we cannot step out from the C++ part of CHIMBLE to switch in new events, they have to be catered for prior to the model run. This function builds a list with each event stored in it (e.g. the list may contain a couple of Meteorology datasets and a few different grid files). By storing them in a list a priori, the C++ routines can access them during the model run.  
 
+9. Groundwater Module Initialisation.r  
 
-9. Groundwater Module Initialisation.r
 10. Groundwater Placeholder.r
 11. Hydrology functions.r
 12. Hypsographic Calcs.r
