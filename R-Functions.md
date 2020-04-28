@@ -62,8 +62,17 @@ This function is used to maintain events and scenarios.
 > * FindEvents – Because we cannot step out from the C++ part of CHIMBLE to switch in new events, they have to be catered for prior to the model run. This function builds a list with each event stored in it (e.g. the list may contain a couple of Meteorology datasets and a few different grid files). By storing them in a list a priori, the C++ routines can access them during the model run.  
 
 9. Groundwater Module Initialisation.r  
+The groundwater module preps all the grids required for the groundwater module. Most of this module is setup as code that runs once when called and is not included in the functions. Many of these modules are duplicated in the groundwater C++ code.
+> * func.Lakedepths – This function is run as a check to make sure lakes can't go below their minimum depth. 
+> * func.GWrecharge – This function is used to convert recharge values from the catchment soil (which is part of the 1D  lake model) to recharge across the entire groundwater area (which is a 2D finite difference model).
+> * func.GWETgrid – This does the same as func.GWrecharge but for evapotranspiration.
+> * func.class – Fills out the Classgrid matrix with numeric codes defining catchments, lakes and area outdside of the lake catchments. The classes assigned are dependant upon the lake depths. 
+> * func.Lakeconductance – Defines lake floor conductance based on LakeKgrid (hydraulic conductivity) and lake sediment thickness.
+> * func.Lakeflow – Runs the groundwater module.
 
-10. Groundwater Placeholder.r
+10. Groundwater Placeholder.r  
+This module is used to create empty matrixes for the various grids required for the groundwater module. This means that even though the grids aren't used in the C++ model run (when the groundwater module is inactive), they can still be called in the c++ arguments. This simplifies the C++ coding.
+
 11. Hydrology functions.r
 12. Hypsographic Calcs.r
 13. Isotope functions.r
