@@ -95,12 +95,26 @@ These functions are generally legacy functions. Many originated from the work of
 > * func.KcLake – This function sets a seasonal variable Kc, based on month, with a slight offset to account for the lag in average lake and air temperatures. 
 > * func.Fe – Calculates evaporation flux from the lake.
 12. Hypsographic Calcs.r  
+This routine calculates various lake morphological features based on either line segments or loess smoothing of the hypsographic curves and the lake volume.
+> * func.Lakearea – Calculates surface area based on lake volume.
+> * func.Lakedepth – Calculates lake depth based on lake volume.
+> * func.Lakevolume – Calculates volume based on lake depth.
+> * ShowHypsoCurves – Plots the hypsographic curve and the fitting method.
 
+13. Isotope functions.r  
+These functions are also superseded by the C++ functions.
+> * func.dE – Calculates the isotopic composition of evaporative flux from the lake, based on the Craig and Gordon model. It uses the same method as in Steinman 2010.
+> * func.df – Switches between 18O and 2H so that we can minimise code duplication. Used in the calculation to estimate the isotopic composition of atmospheric vapour.
 
-13. Isotope functions.r
-14. Lake Sediment Estimator.R
+14. Lake Sediment Estimator.R  
+This routine is intended to establish the lake sediment thickness based on the maximum height, and the maximum thickness and an exponent to bias lake sediment thickness from a linear trend to a bottom bias. At maximum height the thickness will be 0, increasing to the maximum thickness at the lowest lake depth. It requires the catchment number, the max lake height, and the maximum sediment depth. In addition, an exponent term is used to vary the degree of change of the sediment thickness, with a higher exponent biasing the lake sediment towards the bottom of the lake. 
+
 15. Lake temperature validation.r
+> * func.Toff – Really simple function that limits the lake temperature to a minimum of 4ºC, regardless of the air temperature. Lake surface temperature and air temperature are usually linearly correlated. However, CHIMBLE can't (yet) deal with lake surface freezing. 
+
 16. Load historical data.r
+
+
 17. MapPlotter.r
 18. MassBal Checks.r
 19. Output datasets.r
