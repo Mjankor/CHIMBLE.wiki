@@ -110,7 +110,7 @@ These functions are also superseded by the C++ functions.
 This routine is intended to establish the lake sediment thickness based on the maximum height, and the maximum thickness and an exponent to bias lake sediment thickness from a linear trend to a bottom bias. At maximum height the thickness will be 0, increasing to the maximum thickness at the lowest lake depth. It requires the catchment number, the max lake height, and the maximum sediment depth. In addition, an exponent term is used to vary the degree of change of the sediment thickness, with a higher exponent biasing the lake sediment towards the bottom of the lake. 
 
 15. Lake temperature validation.r
-> * func.Toff – Really simple function that limits the lake temperature to a minimum of 4ºC, regardless of the air temperature. Lake surface temperature and air temperature are usually linearly correlated. However, CHIMBLE can't (yet) deal with lake surface freezing. 
+> * func.Toff – This function limits the lake temperature to a minimum of 4ºC, regardless of the air temperature. Lake surface temperature and air temperature are usually linearly correlated. However, CHIMBLE can't (yet) deal with lake surface freezing. 
 
 16. Load historical data.r
 
