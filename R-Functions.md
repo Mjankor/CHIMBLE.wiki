@@ -1,5 +1,5 @@
 A list of all the R functions included in the CHIMBLE code.
-CHIMBLE consists of multiple R script files, most of which contains a series of functions. There is also a library called CHIMBLERcpp_1.0 which contains the main program loop written in C++ and reliant upon the Rcpp library. There is also additional code besides the functions. Functions are intended to be used for code which is called often, whereas each script may also include code that runs only when the script is called. 
+CHIMBLE consists of multiple R script files, most of which contain functions. There is also a library called CHIMBLERcpp_1.0 which contains the main program loop written in C++ and reliant upon the Rcpp library. There is also additional code besides the functions. Functions are intended to be used for code which is called often, whereas each script may also include code that runs only when the script is called. 
 
 1. Chimble 2.0.R  
 This is a very simple script that simply calls each R or C script/program as required. It contains two functions.
