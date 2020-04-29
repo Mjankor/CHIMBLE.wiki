@@ -112,11 +112,16 @@ This routine is intended to establish the lake sediment thickness based on the m
 15. Lake temperature validation.r
 > * func.Toff – This function limits the lake temperature to a minimum of 4ºC, regardless of the air temperature. Lake surface temperature and air temperature are usually linearly correlated. However, CHIMBLE can't (yet) deal with lake surface freezing. 
 
-16. Load historical data.r
+16. Load historical data.r  
+This script checks if a particular historical dataset is expected (set in preferences), and then loads that file into a dataframe.
 
+17. MapPlotter.r  
+This is a plotting routine that is designed the plot the grids used, mostly for the groundwater module, on a map. 
+> * func.rotatemat – transforms each grid file into the expected format.
+> * func.plan – Plots the grid. Has user definable max and min heights. 
 
-17. MapPlotter.r
-18. MassBal Checks.r
+18. MassBal Checks.r  
+
 19. Output datasets.r
 20. Plotter for paper
 21. Plotting routines.r
