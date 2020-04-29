@@ -19,7 +19,7 @@ Autocalibration is a script that is intended to provide a route for auto-calibra
 > * RunCalibration - Runs the evolution calibration cycle for a user-specified number of generations.
 
 4. CHIMBLE Setup.r  
-This module sets up the file paths, reads the preferences and parameters files and applies any variable modifications.
+This module sets up the file paths, reads the preferences and parameters files and applies any variable modifications defined through Scenarios.
 > * VarCompare – This function compares parameter names against those in a scenario file. If a parameter is found in the scenario file, then its value is used in place of the default parameter values. This is only used in the RebuildPaths function. A variant of this function (VarCompareAll) is used for other parameters.
 > * LoadFile – Loads files based on their filepath, and the type of file (Static, Timeseries, Grid).
 > * RebuildPaths – This function builds the paths for input files, based on their subfolder and filename stored in the Filepaths preference file. 
@@ -73,8 +73,30 @@ The groundwater module preps all the grids required for the groundwater module. 
 10. Groundwater Placeholder.r  
 This module is used to create empty matrixes for the various grids required for the groundwater module. This means that even though the grids aren't used in the C++ model run (when the groundwater module is inactive), they can still be called in the c++ arguments. This simplifies the C++ coding.
 
-11. Hydrology functions.r
-12. Hypsographic Calcs.r
+11. Hydrology functions.r  
+These functions are generally legacy functions. Many originated from the work of 'Steinman, B. A., Rosenmeier, M. F., Abbott, M. B., & Bain, D. J. (2010). The isotopic and hydrologic response of small, closed-basin lakes to climate forcing from predictive models: Application to paleoclimate studies in the upper Columbia River basin. Limnology and Oceanography, 55(6), 2231–2245.'. Most have been superseded by C++ functions. 
+
+> * func.CAe – Calculates the lake catchment area based on the lake depth
+> * func.Fsm – Calculates the rate of snowmelt as a function of air temp.
+> * func.Fgw – Calculates groundwater flux based on parameterised groundwater flux in the Meteorology file.
+> * func.Soil – Partitions infiltration and evapotranspiration for the soil layers. Used to determine recharge to the groundwater system or the inflow reservoir (RESin).
+> * func.Evap – Calculates evapotranspiration from the soil layers.
+> * func.Fr – Calculates rainfall over the catchment. (Air temp > 0ºC)
+> * func.Fsf – Calculates snowfall over the catchment. (Air temp < 0ºC)
+> * func.Fin – Calculates flow from the inflow reservoir (RESin) into the lake.
+> * func.SVC – Calculates the volume of the epilimnion based on the stratification depth.
+> * #func.Fslm – No longer used. Functionality now incorporated in func.Fdlm.
+> * func.Fdlm – Uses the SVC volume from func.SVC to calculate the flux between the hypolimnion and epilimnion due to changes in the stratification depth.
+> * func.Fsos – Calculates outseepage from the epilimnion
+> * func.Fdos – Calculates outseepage from the hypolimnion
+> * func.E – Calculates evaporation rate based on the simplified Penman equations from 'Valiantzas, J. D. (2006). Simplified versions for the Penman evaporation equation using routine weather data. Journal of Hydrology, 331(3), 690-702.'
+> * func.PET – As for func.E, but for PET.
+> * func.Fp – Calculates precipitation over the lake. 
+> * func.KcLake – This function sets a seasonal variable Kc, based on month, with a slight offset to account for the lag in average lake and air temperatures. 
+> * func.Fe – Calculates evaporation flux from the lake.
+12. Hypsographic Calcs.r  
+
+
 13. Isotope functions.r
 14. Lake Sediment Estimator.R
 15. Lake temperature validation.r
