@@ -1,8 +1,8 @@
 At the core of CHIMBLE is a mass balance linking several reservoirs.
 
 These are:
-* Lake Epilimnion (surface layer above the seasonal thermocline)
-* Lake Hypolimnion (layer below the seasonal thermocline)
+* Lake epilimnion (surface layer above the seasonal thermocline)
+* Lake hypolimnion (layer below the seasonal thermocline)
 * Soil upper layer
 * Soil lower layer
 * Inflow reservoir
