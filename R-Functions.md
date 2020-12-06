@@ -121,16 +121,38 @@ This is a plotting routine that is designed the plot the grids used, mostly for 
 > * func.plan – Plots the grid. Has user definable max and min heights. 
 
 18. MassBal Checks.r  
+MassBal Checks simply sums up the hydrologic and isotopic fluxes in and out of the system and checks that there are no unexplained losses or gains.
+> * Func.LakeOnlyMassBalCheck – A basic hydrologic and isotopic mass balance that is used when the lake only model is run.
+> * Func.GWLakeMassBalCheck – An expanded hydrologic and isotopic mass balance that is used when the lake and groundwater model is run.
 
 19. Output datasets.r
-20. Plotter for paper
-21. Plotting routines.r
-22. Potentially Useful Code Snippets.txt
-23. Read timeseries.r
-24. RMSE Estimates.r
-25. Salinity_prep.r
-1. Stratification Initialisation.r
-1. Stratification Smoother.r
+A small function that outputs the Meteorological, Lake, Clean (a cleaned simplified dataset for easy analysis), Isotopes, Chemistry and Flux datasets to CSV files.
+> * Output - Outputs CSV files
+
+20. Plotting routines.r
+Various plotting routines
+> * LoadGraphs - Plots basic graphs: hydrology and lake temps, based on which lake models have been run and which historical datasets are available.
+> * HistPlots - Plots model vs historical graphs for temps, isotopes and chemistry, based on which lake models have been run and which historical datasets are available.
+> * SyncDates - Identifies records that match the first day of each month to simplify the plotted data.
+> * LoadBasicGraphs - Used by LoadGraphs to plot a range of hydrological graphs: lake levels, modelled isotopic results, etc.
+> * Calcheck - Compares modelled vs historical data for lake levels.
+> * HistoricalModelPrep - Identifies synchronous records in the modelled and historical data (date matching) and adds the modelled lake water levels values to the lake levels historical data matrix for comparison.
+> * Histplot - Plots modelled vs historical lake levels
+> * HistoricalTempsPrep - Same as HistoricalModelPrep but for temps
+> * Tempsplot - Plots modelled vs historical lake temps
+> * HistoricalChemPrep - Same as HistoricalModelPrep but for chemistry
+> * HistChemplot - Plots modelled vs historical lake chemistry
+> * HistoricalIsoPrep - Same as HistoricalModelPrep but for isotopes
+> * HistIsoplot - Plots modelled vs historical lake isotopes
+> * profplot(columnoffset, rowoffset) - Plots long section profiles of the groundwater water table and lake water level against topography. 
+> * func.rotatemat - Preps the groundwater matrixes for display with func.profplan
+> * func.profplan(gridname) - Generates a map view with shaded contours for groundwater or topo matrixes.
+
+21. Read timeseries.r
+22. RMSE Estimates.r
+23. Salinity_prep.r
+24. Stratification Initialisation.r
+25. Stratification Smoother.r
 
 
 
