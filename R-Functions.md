@@ -149,6 +149,8 @@ Various plotting routines
 > * func.profplan(gridname) - Generates a map view with shaded contours for groundwater or topo matrixes.
 
 21. Read timeseries.r
+A small module that converts the meteorological data into a matrix suitable for the model run. If stratification, or groundwater inflow/outflow is parameterised instead of modelled, then it includes those parameterisations in the meteorological matrix. 
+
 22. RMSE Estimates.r
 23. Salinity_prep.r
 24. Stratification Initialisation.r
